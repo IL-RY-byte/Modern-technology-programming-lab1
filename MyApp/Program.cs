@@ -1,4 +1,6 @@
-﻿using System;
+﻿// Greeting feature implementation
+
+using System;
 
  
 
